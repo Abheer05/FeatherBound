@@ -1,4 +1,45 @@
-This is for the multiplatform game module for PP 1.1 Group A.
+# FeatherBound
+
+Take flight. Explore the unknown. Survive a mysterious world.
+
+A third-person survival adventure bird simulator — fly across four distinct biomes, gather resources, craft equipment, and battle hostile creatures while uncovering the truth behind a world that isn't as natural as it seems.
+
+Developed as Project F in the [Game Alphabet Development (GAD)](#) series, and my university group project.
+
+## Features
+
+- Free-flight exploration across four biomes: Skyaera, Hailcrest, Scorchvaal, Darkturnum
+- Survival systems: health, hunger, stamina
+- Combat system: melee attacks, elemental ranged attacks, shield-based defence
+- Crafting system with collectible resources and upgradeable equipment
+- Multiple enemy types with unique behaviours, plus boss battles per biome
+- Day/night cycle and story-driven progression
+
+## Built With
+
+- Unity
+- C#
+
+## Development
+
+Built as a university group project alongside two team members. My contribution covered lore, game direction, all four biome environments (layout, environmental storytelling, resource/enemy placement), and enemy behaviour/balancing across the whole game. Teammates handled player systems, UI, and the core gameplay loop.
+
+## Download
+
+Download on itch.io: [aevious.itch.io/featherbound](https://aevious.itch.io/featherbound)
+
+## Credits
+
+Developed by Aevious and two team members. Some assets sourced from the Unity Asset Store — See the detailed list below.
+
+## License
+
+© 2026 Aevious and contributors. All Rights Reserved.
+
+This project is a university submission and personal portfolio piece.
+
+- You may download and play the game.
+- You may not modify, redistribute, or sell this project or its assets.
 
 Assets used:
 
